@@ -61,7 +61,7 @@ Yingjian Li(Supervisor), **Yushi Zeng**, Dongmei Jiang, Yaowei Wang, Guangming L
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TAC 2026</div><img src='images/sentiment.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TAC 2024</div><img src='images/sentiment.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [A knowledge-enhanced and topic-guided domain adaptation model for aspect-based sentiment analysis](https://ieeexplore.ieee.org/abstract/document/10172275)
